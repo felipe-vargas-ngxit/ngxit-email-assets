@@ -1,0 +1,1 @@
+# ngxit-email-assets
